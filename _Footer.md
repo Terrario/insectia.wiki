@@ -1,0 +1,1 @@
+Insectia is an open source Real-time Strategy game developed under GPL 3.0 License.
