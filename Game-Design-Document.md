@@ -29,7 +29,7 @@ Time: `todo` how long will this game take to be made?
 
 Core team:
 
-* Nawarian: Programmer, Game Designer. Cost: `todo`
+* [Nawarian](https://twitter.com/nawarian): Programmer, Game Designer. Cost: `todo`
 
 Marketing team:
 
